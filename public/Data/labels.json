@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "labelName": "Name",
+        "placeHolder": "e.g. Stephan King",
+        "name": "name"
+    },
+    {
+        "id": 2,
+        "labelName": "Email Address",
+        "placeHolder": "e.g. stephanking@gmail.com",
+        "name": "email"
+    },
+    {
+        "id": 3,
+        "labelName": "Mobile Number",
+        "placeHolder": "+91 123 456 7890",
+        "name": "phone"
+    }
+]

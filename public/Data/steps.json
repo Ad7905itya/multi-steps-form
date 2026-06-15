@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "content": "Your info"
+    },
+    {
+        "id": 2,
+        "content": "Select plan"
+    },
+    {
+        "id": 3,
+        "content": "Add-ons"
+    },
+    {
+        "id": 4,
+        "content": "Summary"
+    }
+]
