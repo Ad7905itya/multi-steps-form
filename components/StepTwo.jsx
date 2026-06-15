@@ -1,7 +1,5 @@
 'use client'
 
-import Image from "next/image"; // Optional: agar aap next/image use kar rahe hain
-
 export default function StepTwo({ formData, setFormData, handleBack }) {
     const { plan, billing } = formData;
 
